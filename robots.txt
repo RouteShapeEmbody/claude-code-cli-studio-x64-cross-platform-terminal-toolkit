@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://routeshapeembody.github.io/claude-code-cli-studio-x64-cross-platform-terminal-toolkit/sitemap.xml
